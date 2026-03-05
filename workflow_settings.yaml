@@ -1,0 +1,4 @@
+defaultProject: project-c796872f-3378-4a9a-a01
+defaultDataset: test_ds
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.42
